@@ -74,25 +74,25 @@
             {
                 "id": 1,
                 "image": "./team_member_1.png",
-                "name": "JOHNATHAN TYLER",
+                "name": "Shambhuraj Patil",
                 "designation": "Founder & Head Chef"
             },
             {
                 "id": 2,
-                "image": "./team_member_2.png",
-                "name": "WADE WARREN",
+                "image": "./team_member_2.jpg",
+                "name": "Pritam Kalekar",
                 "designation": "Sous Chef"
             },
             {
                 "id": 3,
-                "image": "./team_member_3.png",
-                "name": "JHON DOE",
+                "image": "./team_member_3.jpg",
+                "name": "Sanket Chahare",
                 "designation": "Fast Food Chef"
             },
             {
                 "id": 4,
-                "image": "./team_member_4.png",
-                "name": "ALEX COAL",
+                "image": "./team_member_4.jpg",
+                "name": "Yash Inamdar",
                 "designation": "Senior Chef"
             }
         ],

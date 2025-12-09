@@ -643,6 +643,9 @@ nav svg {
 }
 .team .container .team_container .card img {
   width: 175px;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 8px;
   margin-bottom: 1rem;
 }
 .team .container .team_container .card h3 {
@@ -661,6 +664,7 @@ nav svg {
 @media (max-width: 1050px) {
   .team .container .team_container .card img {
     width: 135px;
+    height: 135px;
   }
 }
 @media (max-width: 910px) {
@@ -674,6 +678,7 @@ nav svg {
   }
   .team .container .team_container .card img {
     width: 220px;
+    height: 220px;
   }
 }
 @media (max-width: 550px) {
@@ -682,6 +687,7 @@ nav svg {
   }
   .team .container .team_container .card img {
     width: 150px;
+    height: 150px;
   }
 }
 /*********************************************************************************************************************/

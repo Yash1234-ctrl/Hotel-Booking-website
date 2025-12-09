@@ -30,8 +30,13 @@ const reservationSchema = new mongoose.Schema({
   phone: {
     type: String,
     required: true,
-    minLength: [11, "Phone number must contain 11 Digits."],
-    maxLength: [11, "Phone number must contain 11 Digits."],
+    validate: {
+      validator: function (v) {
+        // Accept 10 or 11 digit phone numbers (digits only)
+        return /^\d{10,11}$/.test(v);
+      },
+      message: "Phone number must contain 10 or 11 digits.",
+    },
   },
 });
 
